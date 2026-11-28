@@ -1,0 +1,12 @@
+{
+  "name": "zqmp-repo1",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned QQ Music API (Repo 1) service for ZQMP",
+  "scripts": {
+    "start": "node node_modules/@yakult-green-tea/qq-music-api/dist/src/app.js"
+  },
+  "dependencies": {
+    "@yakult-green-tea/qq-music-api": "file:../vendor/yakult-green-tea-qq-music-api-3.3.9.tgz"
+  }
+}

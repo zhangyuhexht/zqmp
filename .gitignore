@@ -1,0 +1,33 @@
+# Android and Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+
+# Node.js
+node_modules/
+*.log
+
+# Local backend secrets and runtime state
+backend/.env
+backend/state/
+backend/tls/
+backend/vendor/package/
+backend/**/.auth-state/
+
+# Signing material
+*.keystore
+*.jks
+
+# Local tools, references, and private delivery files
+.android/
+.reference/
+.tmp/
+delivery/
+planning/
+
+# OS files
+.DS_Store
+Thumbs.db
